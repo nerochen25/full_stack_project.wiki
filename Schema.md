@@ -6,7 +6,23 @@ column name     | data type | details
 `email_address`   | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
-`profile_description`| string    |
+`profile_description`| string |
+
+## `projects`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`title  `         | string    | not null
+`description`     | string    | not null
+`creator_id`      | integer   | not null, indexed, unique
+`category_id`     | integer   | not null, indexed, unique
+`collection_id`   | integer   | not null
+`funding_goal`    | integer   | not null
+`amount_pledged`  | integer   | 
+`reward_offered`  | boolean   | 
+`due_date`        | date      | not null
+`reward_id`       | integer      | not null, indexed, unique
 
 
---- 
+
+
