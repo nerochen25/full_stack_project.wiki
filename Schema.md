@@ -23,6 +23,27 @@ column name     | data type | details
 `due_date`        | date      | not null
 `reward_id`       | integer      | not null, indexed, unique
 
+## `categories`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`name  `        | string    | not null
+`parent_category_id`   | string    | 
+
+## `collections`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`name  `        | string    | not null
+
+## `pledges`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`amount  `      | integer   | not null
+`supporter_id  `| integer   | not null
+`project_id  `  | integer   | not null
+`reward_id`     | integer   | 
 
 
 
