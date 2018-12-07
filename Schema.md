@@ -16,7 +16,6 @@ column name     | data type | details
 `description`     | text      | not null
 `creator_id`      | integer   | not null, indexed, unique
 `category_id`     | integer   | not null, indexed, unique
-`collection_id`   | integer   | not null
 `funding_goal`    | integer   | not null
 `amount_pledged`  | integer   | 
 `reward_offered`  | boolean   | 
