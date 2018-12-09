@@ -28,7 +28,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `name  `        | string    | not null
-`parent_category_id`   | string    | 
+`parent_category_id`   | integer    | not sure about this one
 
 ## `collections`
 column name     | data type | details
