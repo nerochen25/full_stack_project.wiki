@@ -56,6 +56,7 @@ column name     | data type | details
 `item_name`     | string   | not null
 `digital_item`   | boolean   |
 `estimated_delivery`   | date   |
+`delivery_location_limit`| string    | 
 `limited_availability`   | boolean   | not null
 `backer_limit`   | integer   |
 
