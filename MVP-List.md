@@ -13,6 +13,6 @@
 ## Search (17-18 Dec)
 * users can search for projects by keyword matching the project title/description
 ## Backing projects & rewards (19-20 Dec)
-* users need to be logged in to make/edit/cancel a pledge
+* users need to be logged in to creat/edit/cancel a pledge
 * users can choose to pledge with or without a reward; if with a reward, users can enter an amount greater than the qualifying minimum for the reward
 ## A production README (20 Dec)
