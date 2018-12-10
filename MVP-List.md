@@ -1,6 +1,6 @@
 ### WeAreStarters, a Kickstarter clone, is a platform for creators to find support from the member community to turn their ideas into reality.
 
-## hosting on HeroKu (11 Dec)
+## Hosting on HeroKu (11 Dec)
 ## New account creation, login, and guest/demo login (11-12 Dec)
 * users can sign up, sign in, log out
 * users can use a demo login
