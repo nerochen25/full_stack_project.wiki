@@ -5,8 +5,8 @@
       1: {
         id: ,
         username: '',
-        email_address: '',
-        profile_description: ''
+        emailAddress: '',
+        profileDescription: ''
         }
     },
     projects: {
@@ -14,15 +14,15 @@
         id: 1,
         title: 'Project 1',
         description: 'a project that focuses on leather wallet',
-        creator_id: 1,
-        supporter_id: [1,2,3,4],
-        category_id: 1,
-        collection_id: 1,
-        funding_goal: 1000,
-        amount_pledged: 500,
-        reward_offered: false,
-        due_date: "May 25 2018",
-        reward_id: [1,2,3]
+        creatorId: 1,
+        supporterId: [1,2,3,4],
+        categoryId: 1,
+        collectionId: 1,
+        fundingGoal: 1000,
+        amountPledged: 500,
+        rewardOffered: false,
+        dueDate: "May 25 2018",
+        rewardId: [1,2,3]
       }  
     },
     categories: {
@@ -41,37 +41,37 @@
       1: {
         id: 1,
         amount: 5000,
-        supporter_id: 25,
-        project_id: 2,
-        reward_id: 10
+        supporterId: 25,
+        projectId: 2,
+        rewardId: 10
       }
     },
     rewards: {
       1: {
         id: 1,
-        project_id: 3,
-        pledge_amount: 400,
+        projectId: 3,
+        pledgeAmount: 400,
         title: "$10 or more",
-        item_name: ["Pistachio Wars sticker", "Newsletter"],
+        itemName: ["Pistachio Wars sticker", "Newsletter"],
         description: "Won't let you down",
-        estimated_delivery: "May 20 2018",
-        delivery_location_limit: "Anywhere in the world",
-        limited_availability: false,
-        backer_limit: 500
+        estimatedDelivery: "May 20 2018",
+        deliveryLocationLimit: "Anywhere in the world",
+        limitedAvailability: false,
+        backerLimit: 500
       }
     },
     bookmarks: {
       1: {
         id: 1,
-        watch_id: [1,2,3,4],
-        project_id: [5,6,7],
+        watchId: [1,2,3,4],
+        projectId: [5,6,7],
       }
     },
     comments: {
       1: {
         id: 1,
-        project_id: 1,
-        commenter_id: 1,
+        projectId: 1,
+        commenterId: 1,
       }
     }
   }
