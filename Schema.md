@@ -17,21 +17,20 @@ column name     | data type | details
 `description`     | text      | not null
 `creator_id`      | integer   | not null, indexed, foreign key
 `category_id`     | integer   | not null, indexed, foreign key
-`collection_id`   | integer   | not null, foreign key
 `funding_goal`    | float   | not null
 `amount_pledged`  | float   | 
 `reward_offered`  | boolean   | 
 `due_date`        | date      | not null
 `reward_id`       | integer      | not null, indexed, unique, foreign key
 
-## `categories`
+## `bookmarks`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`name  `        | string    | not null
-`project_id  `  | integer   | not null, indexed, foreign key
+`watch_id  `  | integer   | not null, foreign key
+`project_id  `| integer   | not null, foreign key
 
-## `collections`
+## `categories`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
@@ -61,13 +60,6 @@ column name     | data type | details
 `delivery_location_limit`| string    | 
 `limited_availability`   | boolean   | not null
 `backer_limit`   | integer   |
-
-## `bookmarks`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `           | integer   | not null, primary key
-`watch_id  `  | integer   | not null, foreign key
-`project_id  `| integer   | not null, foreign key
 
 ## `comments`
 column name     | data type | details
