@@ -75,6 +75,9 @@
       }
     }
   }
+  session: {
+    currentUserId: 1
+  },
   ui: {
     loading: true/false,
     sorting: ['magic(random)', 'nearly funded', 'just launched', 'ending soon'],
