@@ -31,12 +31,6 @@
         name: "Education",
       }
     },
-    collections: {
-      1: {
-        id: 1,
-        name: "Potential Projects",
-      }
-    },
     pledges: {
       1: {
         id: 1,
