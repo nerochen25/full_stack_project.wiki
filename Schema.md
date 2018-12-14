@@ -18,10 +18,8 @@ column name     | data type | details
 `creator_id`      | integer   | not null, indexed, foreign key
 `category_id`     | integer   | not null, indexed, foreign key
 `funding_goal`    | float   | not null
-`amount_pledged`  | float   | 
-`reward_offered`  | boolean   | 
+`reward_offered`  | boolean   |  ????
 `due_date`        | date      | not null
-`reward_id`       | integer      | not null, indexed, unique, foreign key
 
 ## `bookmarks`
 column name     | data type | details
