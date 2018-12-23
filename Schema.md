@@ -33,7 +33,6 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `name  `        | string    | not null
-`project_id  `  | integer   | not null, indexed, foreign key
 
 ## `pledges`
 column name     | data type | details
